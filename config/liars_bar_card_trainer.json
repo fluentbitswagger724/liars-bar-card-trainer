@@ -1,0 +1,7 @@
+{
+  "package": "liars-bar-card-trainer",
+  "target": "Liar's Bar BepInEx Card/Dice Inspector & Camera Mod",
+  "version": "v2.7.0",
+  "arch": "x86_64",
+  "salt": "7979dd"
+}
