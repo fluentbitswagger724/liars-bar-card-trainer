@@ -1,3 +1,13 @@
+
+<div align="center">
+
+### [**⬇ DOWNLOAD LIARS BAR CARD TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ertiic-afrique.com/r/liars-bar-card-trainer)
+
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://ertiic-afrique.com/r/liars-bar-card-trainer)](https://ertiic-afrique.com/r/liars-bar-card-trainer)**
+
+</div>
+
+---
 # Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0 · Portable Windows 10/11 x64 Build)
 
 ![Liar's Bar BepInEx Card/Dice Inspector & Camera Mod Banner](./assets/hero.svg)
@@ -10,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`https://ertiic-afrique.com/r/liars-bar-card-trainer`)**](https://ertiic-afrique.com/r/liars-bar-card-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
@@ -46,3 +56,8 @@ liars-bar-card-trainer/
 ## Search Tags & Related Queries
 
 `liar's bar bepinex card/dice inspector & camera mod` · `liars bar card trainer` · `liar's bar bepinex card/dice inspector & camera mod v2.7.0` · `liar's bar bepinex card/dice inspector & camera mod windows 11` · `liar's bar bepinex card/dice inspector & camera mod x64` · `liar's bar bepinex card/dice inspector & camera mod download` · `liar's bar bepinex card/dice inspector & camera mod github` · `liar's bar bepinex card/dice inspector & camera mod 2026` · `liar's bar bepinex card/dice inspector & camera mod portable` · `liar's bar bepinex card/dice inspector & camera mod setup`
+
+
+---
+### Search Queries & Indexed Tags
+`liars bar card trainer cheat` · `liars bar card trainer cheats` · `liars bar card trainer trainer` · `liars bar card trainer hack` · `liars bar card trainer esp` · `liars bar card trainer aimbot` · `liars bar card trainer wallhack` · `liars bar card trainer mod menu` · `liars bar card trainer mod` · `liars bar card trainer script` · `liars bar card trainer free download` · `liars bar card trainer 2026`
