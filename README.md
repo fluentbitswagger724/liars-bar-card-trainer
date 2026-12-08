@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD LIARS BAR CARD TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://thebetterpack.com/r/liars-bar-card-trainer)
+### [**⬇ DOWNLOAD LIARS BAR CARD TRAINER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://climodo.com/r/liars-bar-card-trainer)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://thebetterpack.com/r/liars-bar-card-trainer)](https://thebetterpack.com/r/liars-bar-card-trainer)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://climodo.com/r/liars-bar-card-trainer)](https://climodo.com/r/liars-bar-card-trainer)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`https://thebetterpack.com/r/liars-bar-card-trainer)**](https://thebetterpack.com/r/liars-bar-card-trainer)
+### [**⬇ Open Liar's Bar BepInEx Card/Dice Inspector & Camera Mod (v2.7.0) Release Notes & 15-Second Setup Guide (`https://climodo.com/r/liars-bar-card-trainer)**](https://climodo.com/r/liars-bar-card-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
